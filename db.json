@@ -1,0 +1,190 @@
+{
+  "printers": [
+    {
+      "id": "1",
+      "brand": "LG",
+      "artical": "LG-1234NP",
+      "speed": 1,
+      "plasticCoil": null,
+      "queue": [
+        {
+          "id": "4802170",
+          "name": "вы",
+          "perimeter": 34,
+          "created": null
+        }
+      ],
+      "currentFigure": null,
+      "progress": 0,
+      "error": null
+    },
+    {
+      "id": "2",
+      "brand": "dsd1111",
+      "artical": "SNY-14",
+      "speed": 3,
+      "plasticCoil": {
+        "id": "3585159",
+        "material": "10",
+        "color": "Фиолетовый",
+        "length": 455
+      },
+      "queue": [],
+      "currentFigure": null,
+      "progress": 0,
+      "error": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "2",
+      "name": "Значок",
+      "perimeter": 10,
+      "color": "Зеленый",
+      "created": "2024-12-09 22:05:22"
+    },
+    {
+      "id": "2319541",
+      "name": "вы",
+      "perimeter": 34,
+      "color": "Синий",
+      "created": "2024-12-16T19:14:43.762Z"
+    },
+    {
+      "id": "5653175",
+      "name": "Значок",
+      "perimeter": 10,
+      "color": "Синий",
+      "created": "2024-12-16T19:16:03.635Z"
+    },
+    {
+      "id": "5999333",
+      "name": "Аначок",
+      "perimeter": 10,
+      "color": "Черный",
+      "created": "2024-12-09 22:07:22"
+    },
+    {
+      "id": "6805157",
+      "name": "Значок",
+      "perimeter": 10,
+      "created": "2024-12-16T19:16:53.955Z",
+      "color": "Синий"
+    },
+    {
+      "id": "4995556",
+      "name": "Значок",
+      "perimeter": 10,
+      "created": "2024-12-16T19:19:35.899Z",
+      "color": "Черный"
+    },
+    {
+      "id": "2091333",
+      "name": "Значок",
+      "perimeter": 10,
+      "created": "2024-12-16T19:21:51.557Z",
+      "color": "Черный"
+    },
+    {
+      "id": "107470",
+      "name": "Брелок на ключи",
+      "perimeter": 16,
+      "created": "2024-12-16T21:12:18.522Z",
+      "color": "Черный"
+    },
+    {
+      "id": "3730034",
+      "name": "Брелок на ключи",
+      "perimeter": 16,
+      "created": "2024-12-16T21:10:02.255Z",
+      "color": "Синий"
+    },
+    {
+      "id": "220589",
+      "name": "а1",
+      "perimeter": 23,
+      "created": "2024-12-21T10:48:59.170Z",
+      "color": "Фиолетовый"
+    },
+    {
+      "id": "370839",
+      "name": "а1",
+      "perimeter": 23,
+      "created": "2024-12-21T10:49:48.269Z",
+      "color": "Фиолетовый"
+    },
+    {
+      "id": "1411404",
+      "name": "а1",
+      "perimeter": 23,
+      "created": "2024-12-21T10:50:26.702Z",
+      "color": "Фиолетовый"
+    },
+    {
+      "id": "9984728",
+      "name": "а1",
+      "perimeter": 23,
+      "created": "2024-12-21T10:51:22.365Z",
+      "color": "Фиолетовый"
+    },
+    {
+      "id": "8800944",
+      "name": "а1",
+      "perimeter": 23,
+      "created": "2024-12-21T10:52:26.201Z",
+      "color": "Фиолетовый"
+    },
+    {
+      "id": "8744904",
+      "name": "Значок",
+      "perimeter": 10,
+      "created": "2024-12-21T11:11:59.205Z",
+      "color": "Фиолетовый"
+    },
+    {
+      "id": "8448516",
+      "name": "Значок",
+      "perimeter": 10,
+      "created": "2024-12-21T11:13:38.421Z",
+      "color": "Фиолетовый"
+    },
+    {
+      "id": "4802170",
+      "name": "вы",
+      "perimeter": 34,
+      "created": null
+    }
+  ],
+  "coils": [
+    {
+      "id": "1",
+      "material": "PETG",
+      "color": "Синий",
+      "length": 2
+    },
+    {
+      "id": "2",
+      "material": "ZORR",
+      "color": "Черный",
+      "length": 4
+    },
+    {
+      "id": "6210849",
+      "material": "PX06",
+      "color": "Красный",
+      "length": 4
+    },
+    {
+      "id": "4431579",
+      "material": "djhgfjhsg",
+      "color": "Красный",
+      "length": 4
+    },
+    {
+      "id": "3585159",
+      "material": "10",
+      "color": "Фиолетовый",
+      "length": 455
+    }
+  ]
+}
